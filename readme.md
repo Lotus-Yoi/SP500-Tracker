@@ -1,4 +1,7 @@
 # SP500 Tracker
+现已重构项目，新地址https://github.com/Lotus-Yoi/NEW-SP500-Tracker
+
+通过拉取指标与筛选新闻交给LLM分析S&P500波动。
 
 本来是出于对 pandas 的好奇，挑了一个刚好在看、也适合进行分析的 S&P 500 作为实战项目，尝试从真实数据入手学习数据处理。
 
